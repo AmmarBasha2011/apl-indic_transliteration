@@ -1,20 +1,20 @@
 {
-  "name": "indic_transliteration",
-  "package": "indic_transliteration",
-  "version": "1.0.0",
-  "title": "مكتبة indic_transliteration — مكتبة indic_transliteration للغة APL للغة APL",
-  "description": "مكتبة indic_transliteration للغة APL. كلمات عربية للغة APL تلف حزمة indic_transliteration.",
-  "entry": "indic_transliteration_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "indic_transliteration"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "indic_transliteration"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-indic_transliteration"
+ "name": "indic_transliteration",
+ "package": "indic_transliteration",
+ "version": "1.0.0",
+ "title": "مكتبة indic_transliteration للغة APL",
+ "description": "مكتبة indic_transliteration للغة APL. كلمات عربية للغة APL تلف حزمة indic_transliteration.",
+ "entry": "indic_transliteration_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "indic_transliteration"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "indic_transliteration"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-indic_transliteration"
 }
