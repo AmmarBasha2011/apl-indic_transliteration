@@ -3,7 +3,7 @@
  "package": "indic_transliteration",
  "version": "1.0.0",
  "title": "مكتبة indic_transliteration للغة APL",
- "description": "مكتبة indic_transliteration للغة APL. كلمات عربية للغة APL تلف حزمة indic_transliteration.",
+ "description": "نقل الحروف بين الكتابات الهندية بأسماء عربية: تنعيم الحروف التاميلية وتصحيح نقلها.",
  "entry": "indic_transliteration_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
